@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+sqlalchemy
+asyncpg
+python-dotenv
+imagekitio
+python-multipart
+SECRET="Joshi1223#"
+gourangjoshi101@gmail.com
+gouj121#1
+gourangjoshi2114@gmail.com
+gourang1#
